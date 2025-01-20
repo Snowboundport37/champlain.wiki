@@ -26,8 +26,8 @@ Here’s what you can find in my wiki:
 
 ### Courses and Notes
 
-- [SEC350: Enterprise & Network Security Controls](SEC350/README.md)
-- [SEC355: Ethical Hacking & Penetration Testing](SEC355/README.md)
+- [SEC350: Enterprise & Network Security Controls](SEC350)
+- [SEC355: Ethical Hacking & Penetration Testing](SEC355)
 
 ### Assignments
 
