@@ -26,20 +26,23 @@ Here’s what you can find in my wiki:
 
 ### Courses and Notes
 
-- **355**: Resources and notes specific to Course 355.
-- **350**: Resources and notes specific to Course 350.
+- [SEC350: Enterprise & Network Security Controls](SEC350/README.md)
+- [SEC355: Ethical Hacking & Penetration Testing](SEC355/README.md)
 
 ### Assignments
 
-A record of projects and challenges I’ve tackled.
+Explore detailed assignments and projects for various courses:  
+- [Assignments Folder](Assignments/README.md)
 
 ### Cybersecurity Projects
 
-Hands-on experiences with penetration testing, network security, and more.
+Hands-on experiences with penetration testing, network security, and more:  
+- [Cybersecurity Projects Folder](Cybersecurity-Projects/README.md)
 
 ### Entrepreneurship Insights
 
-Lessons and strategies from running **VermillionDigitalMarketing**.
+Lessons and strategies from running **VermillionDigitalMarketing**:  
+- [Entrepreneurship Insights Folder](Entrepreneurship-Insights/README.md)
 
 ---
 
