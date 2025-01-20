@@ -1,6 +1,6 @@
 # Navigation
 
-#(Andrei Gorlitsky's Academic Wiki)
+- (Andrei Gorlitsky's Academic Wiki)
 
 ## Assignments
 - [Assignments for Enterprise & Network Security Controls (SEC350)](SEC350-Assignments)
