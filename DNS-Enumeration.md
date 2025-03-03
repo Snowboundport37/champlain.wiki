@@ -43,3 +43,41 @@ cat zt.txt | grep -E "IN\s+A" | awk '{print $1, $5}'
 [DNS Scan Script](https://github.com/Snowboundport37/champlain/blob/main/dns_scan_fast.sh)
 [Reverse Lookup Script](https://github.com/Snowboundport37/champlain/blob/main/dns_reverse_lookup.sh)
 
+
+
+#### **4. Click "Save Page"**
+- After saving, **copy the URL of the Wiki page** and submit it for Deliverable 8.
+
+---
+
+### **📌 Deliverable 9: Write Your Reflection**
+#### **1. Create a New Wiki Page**
+- Click **"New Page"** in the **Wiki** section.
+- Name it **"DNS Enumeration Reflection"**.
+
+#### **2. Add the Following Content**
+Copy and paste this into the **wiki editor**:
+```markdown
+# DNS Enumeration Reflection
+
+## What I Learned
+During this lab, I explored multiple techniques for DNS enumeration. I learned:
+- How to scan a **/24 network for open DNS servers** using a **Bash script**.
+- How to perform **reverse lookups** using the `host` command.
+- How to use **Nmap** for port scanning and DNS discovery.
+- How to attempt a **zone transfer** and extract useful information.
+
+## Challenges Faced
+One of the challenges I faced was:
+- **GitHub Authentication Issues:** I had to configure SSH keys and personal access tokens to push my scripts.
+- **Slow Scanning:** My first Bash script was slow, but I improved it using **parallel processing**.
+
+## Scripts and Commands Used
+Here are the scripts and commands I used:
+- **[DNS Scan Script](https://github.com/Snowboundport37/champlain/blob/main/dns_scan_fast.sh)**
+- **[Reverse Lookup Script](https://github.com/Snowboundport37/champlain/blob/main/dns_reverse_lookup.sh)**
+- **Nmap Commands:**
+  ```bash
+  nmap -p 53 --open -Pn -oG dns-servers2.txt 10.0.5.0/24
+  grep "53/open" dns-servers2.txt | awk '{print $2}'
+
