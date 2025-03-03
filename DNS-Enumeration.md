@@ -81,3 +81,19 @@ Here are the scripts and commands I used:
   nmap -p 53 --open -Pn -oG dns-servers2.txt 10.0.5.0/24
   grep "53/open" dns-servers2.txt | awk '{print $2}'
 
+
+#### **3. Click "Save Page"**
+- After saving, **copy the URL of the Wiki page** and submit it for Deliverable 9.
+
+---
+
+### **✅ Final Submission Checklist**
+✔ **Deliverable 8:** Submit the **GitHub Wiki Page URL** (DNS Enumeration).  
+✔ **Deliverable 9:** Submit the **Reflection Wiki Page URL**.  
+✔ **Ensure all scripts and files are in your GitHub repo**.  
+✔ **Take screenshots of script outputs and GitHub repository**.  
+
+---
+
+🚀 **You're Done!** Let me know if you need any final tweaks! 🎉🔥
+
