@@ -53,8 +53,9 @@ In this lab, we explored **Weevely**, a PHP-based webshell that allows command e
 - **No response from shell.php** → Resolved by restarting Apache (`systemctl restart httpd`).
 
 #### **📸 Screenshots Captured:**
-- Weevely session initiation.
 - Wireshark traffic capture.
+![image](https://github.com/user-attachments/assets/b72084ca-5c01-4de4-bbf2-9016318f81e8)
+
 
 ---
 
@@ -130,7 +131,12 @@ This lab focused on various **reverse shell techniques**, including **Bash, Netc
 
 #### **📸 Screenshots Captured:**
 - Successful reverse shell on Kali.
+![image](https://github.com/user-attachments/assets/2fcdcabb-1fe3-43e3-b4b2-50faa7214c2d)
+
 - Wireshark TCP stream capture.
+
+![image](https://github.com/user-attachments/assets/2b8edab3-1fb7-4f43-ac26-0eb96d66e983)
+
 
 ---
 
