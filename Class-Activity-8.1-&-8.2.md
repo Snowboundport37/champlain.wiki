@@ -53,6 +53,9 @@ In this lab, we explored **Weevely**, a PHP-based webshell that allows command e
 - **No response from shell.php** → Resolved by restarting Apache (`systemctl restart httpd`).
 
 #### **📸 Screenshots Captured:**
+
+![image](https://github.com/user-attachments/assets/e4e2950d-acec-470e-b02a-2b55bdb6fd8f)
+
 - Wireshark traffic capture.
 ![image](https://github.com/user-attachments/assets/b72084ca-5c01-4de4-bbf2-9016318f81e8)
 
