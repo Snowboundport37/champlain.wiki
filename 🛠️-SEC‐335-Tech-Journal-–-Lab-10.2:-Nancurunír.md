@@ -2,9 +2,7 @@
 
 ## 🧙‍♂️ Project Theme
 **Target:** `nancurunir.shire.org`  
-**Team:** Fellowship Security Solutions  
-**Pentester:** Andrei the Grey
-
+**Pentester:** Andrei
 ---
 
 ## 🧪 Technical Process Summary
