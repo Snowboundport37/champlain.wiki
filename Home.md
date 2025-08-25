@@ -13,7 +13,7 @@ Feel free to explore and learn along with me as I document my journey in **cyber
 ## About Me
 
 Hi! I’m **Andrei Gorlitsky**, a dedicated **Cybersecurity student** at **Champlain College** and the co-founder of **VermillionDigitalMarketing**. My academic and professional journey is focused on:
-- Learning advanced security concepts like penetration testing and network defense.
+- Learning advanced security concepts like penetration testing, network defense, and enterprise systems.
 - Scaling my **digital marketing agency**, which specializes in web design, SEO, and more, helping businesses grow online.
 
 At Champlain, I strive to merge cybersecurity expertise with business innovation, ensuring both technical growth and entrepreneurial success.
@@ -24,7 +24,14 @@ At Champlain, I strive to merge cybersecurity expertise with business innovation
 
 Here’s what you can find in my wiki:
 
-### Courses and Notes
+### Current Courses and Notes (Senior Year)
+
+- [NET330: Advanced Networking](NET330)
+- [NET410: Capstone Part 1](NET410)
+- [SCI230/320-02: Science Requirement](SCI230-320-02)
+- [SEC345: Advanced Cybersecurity](SEC345)
+
+### Past Courses
 
 - [SEC350: Enterprise & Network Security Controls](SEC350)
 - [SEC355: Ethical Hacking & Penetration Testing](SEC355)
