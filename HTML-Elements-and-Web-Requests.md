@@ -29,10 +29,8 @@ $h2s | ForEach-Object { $_.outerText }
 
 # 13. Get innerText of divs with class "div-1"
 $divs = $scraped_page.ParsedHtml.body.getElementsByTagName("div")
-$divs | Where-Object { $_.getAttributeNode("class").Value -like "*div-1*" } | Select-Object innerText
+$divs | Where-Object { $_.getAttributeNode("class").Value -like "*div-1*" } | Select-Object innerText 
+```
 
-##Output
-
-<img width="1127" height="710" alt="image" src="https://github.com/user-attachments/assets/aeba6146-921c-485c-a635-feee1753bd1a" />
-
-
+### Output
+<img width="1127" height="710" alt="image" src="https://github.com/user-attachments/assets/aaace12a-6532-4262-8eed-1f591b255f21" />
