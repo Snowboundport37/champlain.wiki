@@ -1,71 +1,43 @@
-# Welcome to Andrei Gorlitsky's Academic Wiki
+# Andrei Gorlitsky
 
-This is my personal hub for everything I’m learning and working on during my time at **Champlain College**. It includes:
-- **Assignments**
-- **Course Notes**
-- **Cybersecurity Projects**
-- **Entrepreneurship Insights**
+B.S. Computer Networking and Cybersecurity, Champlain College (May 2026).
+CompTIA Security+, CompTIA A+, Google Cybersecurity Professional Certificate.
 
-Feel free to explore and learn along with me as I document my journey in **cybersecurity** and as a **digital marketing entrepreneur**.
+This wiki is the public hub. Send people here:
 
----
+**https://github.com/Snowboundport37/champlain/wiki**
 
-## About Me
+I use it for course labs, the capstone, and a map of what is (and is not) on GitHub. Client work and Leahy Center casework stay off this page.
 
-Hi! I’m **Andrei Gorlitsky**, a dedicated **Cybersecurity student** at **Champlain College** and the co-founder of **VermillionDigitalMarketing**. My academic and professional journey is focused on:
-- Learning advanced security concepts like penetration testing, network defense, and enterprise systems.
-- Scaling my **digital marketing agency**, which specializes in web design, SEO, and more, helping businesses grow online.
+## Start here
 
-At Champlain, I strive to merge cybersecurity expertise with business innovation, ensuring both technical growth and entrepreneurial success.
+1. [Capstone, as built](Capstone) — Proxmox lab, Ansible remediation, Velociraptor, behavioral detection
+2. [Portfolio map](Portfolio) — what is public, what is private, what is still a gap
+3. [Course index](Course-Index) — every lab writeup on this wiki
 
----
+## Capstone
 
-## Explore This Wiki
+Team project (Champlain NET410). I am one of the authors, not the only one.
 
-Here’s what you can find in my wiki:
+- [Capstone overview](Capstone)
+- [Architecture](Capstone-Architecture)
+- [Behavioral detection and golden-image rebuild](Capstone-Detection)
+- [WannaCry remediation](Capstone-WannaCry)
+- [LokiBot remediation](Capstone-LokiBot)
+- [Original project proposal](Capstone-Project-Proposal) (plan, not the final system)
 
-### Current Courses and Notes (Senior Year)
+The public GitHub repo named `capstone-stuff` is empty. The real tree is still private. This wiki is the readable version until a sanitized repo is published.
 
-- [NET330: Advanced Networking](NET330)
-- [NET410: Capstone Part 1](NET410)
-- [SCI230/320-02: Science Requirement](SCI230-320-02)
-- [SEC345: Advanced Cybersecurity](SEC345)
+## Courses
 
-### Past Courses
+- [NET330 Advanced Networking](NET330)
+- [NET410 Capstone](NET410)
+- [SEC345 / logging and detection labs](SEC345)
+- [SEC350 Enterprise and Network Security Controls](SEC350)
+- [SEC355 Ethical Hacking and Penetration Testing](SEC355)
+- [SYS / CSI scripting labs](SYS-Labs)
 
-- [SEC350: Enterprise & Network Security Controls](SEC350)
-- [SEC355: Ethical Hacking & Penetration Testing](SEC355)
+## Contact
 
-### Assignments
-
-Explore detailed assignments and projects for various courses:  
-- [Assignments Folder](Assignments/README.md)
-
-### Cybersecurity Projects
-
-Hands-on experiences with penetration testing, network security, and more:  
-- [Cybersecurity Projects Folder](Cybersecurity-Projects/README.md)
-
-### Entrepreneurship Insights
-
-Lessons and strategies from running **VermillionDigitalMarketing**:  
-- [Entrepreneurship Insights Folder](Entrepreneurship-Insights/README.md)
-
----
-
-## Contact Me
-
-I’d love to connect!
-- **Email:** [andrei@vermilliondigitalmarketing.com](mailto:andrei@vermilliondigitalmarketing.com)
-- **Phone:** 845-490-4004
-
----
-
-## Why This Wiki Matters
-
-This wiki isn’t just a collection of notes. It’s a **living record** of my learning, growth, and experiences—both as a student and a professional. By documenting everything here, I can reflect on progress, share knowledge, and inspire collaboration.
-
----
-
-### Footer
-© Andrei Gorlitsky 2025 - Champlain College
+Email: coachandreiwestern@gmail.com
+Agency email: andrei@vermilliondigitalmarketing.com

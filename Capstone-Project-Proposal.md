@@ -1,3 +1,5 @@
+> This is the original proposal. For what we actually built, start at [Capstone, as built](Capstone).
+
 **Project 1: Enterprise Proxmox Deployment for Malware Removal with Ansible**
 
 ---
