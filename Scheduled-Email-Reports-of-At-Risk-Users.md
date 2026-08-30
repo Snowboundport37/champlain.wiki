@@ -137,6 +137,7 @@ if ($MyInvocation.InvocationName -ne '.') { configurationMenu }
 
 <div class="section">
 <h2>📧 Email.ps1</h2>
+<p><strong>Do not put SMTP passwords in this writeup or in git.</strong> Use an environment variable or a secret store.</p>
 <pre><code>
 function SendAlertEmail {
     [CmdletBinding()]
@@ -152,7 +153,9 @@ function SendAlertEmail {
     $Subject = $Title
 
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-    $Password   = "nlkaqezoardgbqpr" | ConvertTo-SecureString -AsPlainText -Force
+    $PasswordPlain = $env:GMAIL_APP_PASSWORD
+    if (-not $PasswordPlain) { throw "Set GMAIL_APP_PASSWORD in the environment. Do not hardcode it." }
+    $Password   = $PasswordPlain | ConvertTo-SecureString -AsPlainText -Force
     $Credential = New-Object System.Management.Automation.PSCredential ($From, $Password)
     $now = (Get-Date).ToString("yyyy-MM-dd HH:mm")
 
